@@ -1,0 +1,9 @@
+{
+  "name": "UltraVideo AI",
+  "short_name": "UltraVideo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d14",
+  "theme_color": "#111925",
+  "description": "Photo and video upload preview prototype"
+}

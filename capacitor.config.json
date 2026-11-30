@@ -1,0 +1,6 @@
+{
+  "appId": "com.mem4uk42.ultravideoai",
+  "appName": "UltraVideo AI",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
